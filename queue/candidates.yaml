@@ -141,6 +141,22 @@ candidates:
     first_seen: 2026-10-06
     state: open
     note: null
+  - id: q-b0999b7099
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-md/pr/former-uscis-contractor-pleads-guilty-theft-government-property
+    title: Former USCIS Contractor Pleads Guilty to Theft of Government Property
+    date: 2026-12-01
+    feed: usao-md
+    tags:
+      - embezzlement
+      - law_enforcement
+      - official_is_subject
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-02
+    state: open
+    note: null
   - id: q-5c2ce832dc
     kind: new_case
     source: doj
