@@ -1,5 +1,5 @@
 # Bookkeeping for the queue job: last docket entry seen per watched docket.
-last_run: 2026-12-04T19:33:03.336Z
+last_run: 2026-12-05T19:01:29.477Z
 dockets:
   ilnd:1:21-cr-00086:
     last_entry: 2026-10-03

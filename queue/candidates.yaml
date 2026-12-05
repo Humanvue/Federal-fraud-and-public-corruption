@@ -141,6 +141,53 @@ candidates:
     first_seen: 2026-10-06
     state: open
     note: null
+  - id: q-99d8e3d4ee
+    kind: status_update
+    source: pardon_attorney
+    url: https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present
+    title: Clemency list names Robert P. Burke, who has no clemency recorded
+    date: null
+    feed: null
+    tags:
+      - clemency
+      - name_match
+    event_id: evt-2024-burke-next-jump-bribery
+    entity_id: per-robert-burke
+    first_seen: 2026-12-05
+    state: open
+    note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-aaebafcab6
+    kind: status_update
+    source: pardon_attorney
+    url: https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present
+    title: Clemency list names Brian Lowell Nash II, who has no clemency recorded
+    date: null
+    feed: null
+    tags:
+      - clemency
+      - name_match
+    event_id: evt-2021-air-force-contract-specialist-best-choice-bribery
+    entity_id: per-brian-nash
+    first_seen: 2026-12-05
+    state: open
+    note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-87a68dec7d
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid
+    title: Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force
+    date: 2026-12-04
+    feed: doj-opa
+    tags:
+      - bribery
+      - procurement
+      - fraud
+      - military
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-05
+    state: open
+    note: null
   - id: q-b0999b7099
     kind: new_case
     source: doj
