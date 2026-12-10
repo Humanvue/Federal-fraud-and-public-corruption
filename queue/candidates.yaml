@@ -171,6 +171,21 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-e8e57b58b3
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-edny/pr/former-national-basketball-association-player-pleads-guilty-bribery-and-fraudulent
+    title: Former National Basketball Association Player Pleads Guilty To Bribery And Fraudulent Sports Betting Conspiracy
+    date: 2026-12-09
+    feed: usao-edny
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-10
+    state: open
+    note: null
   - id: q-87a68dec7d
     kind: new_case
     source: doj
