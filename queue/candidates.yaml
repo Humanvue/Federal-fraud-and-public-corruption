@@ -171,6 +171,35 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-0b102880b3
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and
+    title: California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals
+    date: 2026-12-10
+    feed: doj-opa
+    tags:
+      - kickback
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-11
+    state: open
+    note: null
+  - id: q-7a3de7c636
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-edpa/pr/four-former-division-i-athletes-plead-guilty-roles-bribery-and-point-shaving-scheme
+    title: Four Former Division I Athletes Plead Guilty to Roles in Bribery and Point-Shaving Scheme to Fix NCAA Men’s Basketball Games
+    date: 2026-12-10
+    feed: usao-edpa
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-11
+    state: open
+    note: null
   - id: q-e8e57b58b3
     kind: new_case
     source: doj
