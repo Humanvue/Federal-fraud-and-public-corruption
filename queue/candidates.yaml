@@ -171,6 +171,54 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-422a485dc8
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-edpa/pr/former-division-i-athlete-sentenced-year-and-day-prison-his-role-bribery-and-point
+    title: Former Division I Athlete Sentenced to a Year and a Day in Prison for His Role in Bribery and Point-Shaving Scheme to Fix NCAA Men’s Basketball Games
+    date: 2026-12-11
+    feed: usao-edpa
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-12
+    state: open
+    note: null
+  - id: q-5df2bd52f8
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-ma/pr/former-irs-revenue-agent-convicted-filing-false-tax-returns
+    title: Former IRS Revenue Agent Convicted of Filing False Tax Returns
+    date: 2026-12-11
+    feed: usao-ma
+    tags:
+      - false_records
+      - agency_named
+      - official_is_subject
+      - excluded:tax
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-12
+    state: open
+    note: null
+  - id: q-eeb05c763d
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering
+    title: Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions
+    date: 2026-12-11
+    feed: doj-opa
+    tags:
+      - fraud
+      - military
+      - official_is_subject
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-12
+    state: open
+    note: null
   - id: q-0b102880b3
     kind: new_case
     source: doj
