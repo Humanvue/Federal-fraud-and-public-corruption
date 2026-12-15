@@ -171,6 +171,22 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-4cde258365
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-sdny/pr/three-postal-employees-and-two-other-individuals-charged-27-million-treasury-check
+    title: Three Postal Employees And Two Other Individuals Charged In $2.7 Million Treasury Check Fraud Scheme
+    date: 2026-12-14
+    feed: usao-sdny
+    tags:
+      - fraud
+      - postal
+      - official_is_subject
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-15
+    state: open
+    note: null
   - id: q-422a485dc8
     kind: new_case
     source: doj
