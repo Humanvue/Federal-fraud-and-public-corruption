@@ -171,6 +171,52 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-3567c4fb12
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-sc/pr/cousin-scdc-inmate-sentenced-30-months-bribery-scheme
+    title: Cousin of SCDC Inmate Sentenced to 30 Months in Bribery Scheme
+    date: 2026-12-15
+    feed: usao-sc
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-16
+    state: open
+    note: null
+  - id: q-4a6f23fc8c
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-edny/pr/former-goldman-sachs-investment-banker-sentenced-10-years-prison-scheme-bribe-ghanaian
+    title: Former Goldman Sachs Investment Banker Sentenced to 10 Years in Prison for Scheme to Bribe Ghanaian Government Officials
+    date: 2026-12-15
+    feed: usao-edny
+    tags:
+      - bribery
+      - fraud
+      - federal_employee
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-16
+    state: open
+    note: null
+  - id: q-5079fe6c55
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials
+    title: Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials
+    date: 2026-12-15
+    feed: doj-opa
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-16
+    state: open
+    note: null
   - id: q-4cde258365
     kind: new_case
     source: doj
