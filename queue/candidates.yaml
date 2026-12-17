@@ -171,6 +171,22 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-f9e3743085
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-sdca/pr/immigration-officer-and-girlfriend-charged-bribery-scheme
+    title: Immigration Officer and Girlfriend Charged in Bribery Scheme
+    date: 2026-12-16
+    feed: usao-sdca
+    tags:
+      - bribery
+      - fraud
+      - law_enforcement
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-17
+    state: open
+    note: null
   - id: q-3567c4fb12
     kind: new_case
     source: doj
