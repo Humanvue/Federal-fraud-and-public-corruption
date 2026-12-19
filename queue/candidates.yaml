@@ -171,6 +171,22 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-04988d409d
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land
+    title: Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant
+    date: 2026-12-18
+    feed: doj-opa
+    tags:
+      - bribery
+      - federal_employee
+      - excluded:foreign_bribery
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-19
+    state: open
+    note: null
   - id: q-d79e9ff625
     kind: new_case
     source: doj
