@@ -171,6 +171,20 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-db082c9951
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-ma/pr/westwood-man-charged-bribing-former-manager-responsible-safety-boston-public-school
+    title: Westwood Man Charged With Bribing Former Manager Responsible for Safety of Boston Public School Buses
+    date: 2026-12-21
+    feed: usao-ma
+    tags:
+      - bribery
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-22
+    state: open
+    note: null
   - id: q-04988d409d
     kind: new_case
     source: doj
