@@ -171,6 +171,38 @@ candidates:
     first_seen: 2026-12-05
     state: open
     note: "Name match only: confirm it is the same person before recording anything."
+  - id: q-5c01802860
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-ma/pr/former-veterans-affairs-employee-pleads-guilty-fraudulently-obtaining-multiple-covid-0
+    title: Former Veterans Affairs Employee Pleads Guilty to Fraudulently Obtaining Multiple COVID-19 Benefits
+    date: 2026-12-22
+    feed: usao-ma
+    tags:
+      - fraud
+      - agency_named
+      - official_is_subject
+      - excluded:pandemic
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-23
+    state: open
+    note: null
+  - id: q-860c181286
+    kind: new_case
+    source: doj
+    url: https://www.justice.gov/usao-sc/pr/former-scdc-inmate-seventh-and-final-defendant-plead-guilty-prison-bribery-scheme
+    title: Former SCDC Inmate is Seventh and Final Defendant to Plead Guilty to Prison Bribery Scheme
+    date: 2026-12-21
+    feed: usao-sc
+    tags:
+      - bribery
+      - fraud
+    event_id: null
+    entity_id: null
+    first_seen: 2026-12-23
+    state: open
+    note: null
   - id: q-db082c9951
     kind: new_case
     source: doj
